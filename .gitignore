@@ -49,3 +49,12 @@
 /.idea/jarRepositories.xml
 /.idea/misc.xml
 /.idea/vcs.xml
+/target/classes/com/algorithms/dijkstra/Edge.class
+/target/classes/com/algorithms/dijkstra/Node.class
+/target/classes/com/algorithms/dijkstra/PathFinder.class
+/target/classes/com/leetcode/DailyChallenge/LongestSubStringWIthoutRepeatingCharacters.class
+/target/classes/com/leetcode/DailyChallenge/SortedDuplicatesRemover.class
+/target/classes/com/leetcode/models/ListNode.class
+/target/classes/kafka/SimpleKafkaConsumer.class
+/target/classes/logback.xml
+/target/classes/com/algorithms/dijkstra/QueueEntry.class
